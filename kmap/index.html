@@ -363,5 +363,5 @@ window.addEventListener("resize",()=>apply());
 show("toan-canh");
 if(innerWidth>820){about()}
 </script>
-</body>
+<script>(()=>{const m=new URLSearchParams(location.search).get('mon'),s=document.getElementById('fsub');if(m&&s&&[...s.options].some(o=>o.value===m)){s.value=m;s.dispatchEvent(new Event('change'))}if(window.parent!==window){const c=document.createElement('style');c.textContent='#side:not(.open){display:none!important}';document.head.appendChild(c);document.getElementById('side').classList.remove('open');dispatchEvent(new Event('resize'))}})()</script></body>
 </html>
