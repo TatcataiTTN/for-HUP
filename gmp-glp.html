@@ -1,0 +1,866 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>GMP và GLP</title>
+<link rel="icon" href="img/logo-hup.png"><link rel="stylesheet" href="theme.css"></head><body>
+<header><img src="img/logo-hup.png" alt="Logo Trường Đại học Dược Hà Nội (HUP)" width="60" height="60">
+<div><b>Quy định và tiêu chuẩn R&amp;D dược</b><small>Tài liệu tự học theo đề cương Trường Đại học Dược Hà Nội (HUP) · không phải trang của trường</small></div></header>
+<nav><a href="index.html">Lộ trình</a><a href="phap-che.html">1. Pháp chế dược</a><a href="kiem-nghiem.html">2. Kiểm nghiệm dược phẩm</a><a href="tham-dinh.html">3. Xây dựng và thẩm định phương pháp phân tích</a><a href="tieu-chuan.html">4. Tiêu chuẩn nguyên liệu hóa dược</a><a href="gmp-glp.html" class=on>5. GMP và GLP</a><a href="qlcl.html">6. Quản lý chất lượng</a><a href="bai-tap.html">Bài tập</a><a href="pham-vi.html">Phạm vi &amp; giới hạn</a></nav><main>
+<h1>5. GMP và GLP</h1><p class=sub><i>Good Manufacturing and Laboratory Practices</i> · DHA0101092 · thư mục <code>08_GMP_GLP</code></p>
+<section class=box><h2 id=hieu-luc>Văn bản đã thay đổi</h2><div class="tw"><table><tr><th>Đề cương hoặc bài dẫn</th><th>Đang áp dụng</th><th>Nhãn</th><th>Ghi chú (kiểm 26/12/2026)</th></tr><tr><td>TT 35/2018</td><td><b>TT 28/2025</b></td><td>[chưa gắn nhãn]</td><td>theo danh mục môn GMP (Điều 20)</td></tr><tr><td>WHO TRS 957 (2010)</td><td><b>TRS 1052 (2024)</b></td><td>[chưa gắn nhãn]</td><td>thực hành tốt phòng kiểm nghiệm; theo danh mục môn GMP</td></tr></table></div>
+<p>[ĐK]: đã đọc điều khoản hiệu lực hoặc thay thế trong văn bản. [TK]: chỉ tìm web, chưa xác nhận.
+Danh mục môn này không gắn nhãn [ĐK]/[TK] cho từng văn bản: xem cột hiệu lực và cách kiểm trong danh mục bên dưới, chỗ chưa nêu thì cần kiểm tra hiệu lực.</p>
+<details><summary>Danh mục tài liệu và cách kiểm (nguyên văn DANH_MUC.md)</summary><p>Tải ngày 26/12/2026. Tất cả từ cổng chính thức (Chính phủ, Công báo, Cục Quản lý Dược, WHO, OECD), không đăng nhập.</p>
+<p><strong>Cách đã kiểm:</strong> mỗi file được kiểm đúng định dạng PDF (<code>file</code>) và đọc được số trang (<code>pdfinfo</code>). Số hiệu, ngày ban hành, ngày hiệu lực đối chiếu với nội dung file hoặc trang thuộc tính trên vanban.chinhphu.vn. <strong>Không kiểm chữ ký số.</strong> "Còn hiệu lực" nghĩa là tôi không tìm thấy văn bản thay thế khi tra web; chưa tra trên cơ sở dữ liệu pháp luật quốc gia (vbpl.vn).</p>
+<h3 id="dm-1-gmp-thuốc-bản-hiện-hành">1. GMP thuốc (bản hiện hành)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Trang</th>
+<th>Nội dung, cơ quan</th>
+<th>Tình trạng tại 26/12/2026</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TT28-2025_GMP_thuoc.pdf</code></td>
+<td>31</td>
+<td>TT 28/2025/TT-BYT, Bộ Y tế, 01/07/2025: GMP thuốc, nguyên liệu làm thuốc; thay TT 35/2018 (Điều 20)</td>
+<td>Còn hiệu lực; được TT 45/2026 sửa đổi từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/28-byt.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/28-byt.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT28-2025_PL01_WHO-GMP.pdf</code></td>
+<td>155</td>
+<td>Phụ lục I: WHO-GMP</td>
+<td>Đi cùng TT 28/2025</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/1-phuluci-whogmp-final.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/1-phuluci-whogmp-final.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT28-2025_PL02_WHO-GMP_mau.pdf</code></td>
+<td>61</td>
+<td>Phụ lục II: WHO-GMP dẫn xuất máu, huyết tương</td>
+<td>Đi cùng TT 28/2025</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/2-phulucii-whogmpmau.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/2-phulucii-whogmpmau.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT28-2025_PL03_PICS-GMP.pdf</code></td>
+<td>100</td>
+<td>Phụ lục III: PIC/S-GMP</td>
+<td>Đi cùng TT 28/2025</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/3-phuluciii-picsgmp.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/3-phuluciii-picsgmp.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT28-2025_PL04_EU-GMP.pdf</code></td>
+<td>56</td>
+<td>Phụ lục IV: EU-GMP</td>
+<td>Đi cùng TT 28/2025</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/4-phuluciv-eugmp.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/4-phuluciv-eugmp.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT28-2025_PL05_duoc_lieu.pdf</code></td>
+<td>54</td>
+<td>Phụ lục V: thuốc dược liệu</td>
+<td>Đi cùng TT 28/2025</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/5-phulucv-thuocduoclieu-final.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/5-phulucv-thuocduoclieu-final.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT28-2025_PL06_thuoc_co_truyen.pdf</code></td>
+<td>89</td>
+<td>Phụ lục VI: thuốc cổ truyền</td>
+<td>Còn hiệu lực đến 31/12/2026; bị thay/sửa bởi TT 45/2026 từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/6-phulucvi-thuoccotruyen-final.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/6-phulucvi-thuoccotruyen-final.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT28-2025_PL07_vi_thuoc.pdf</code></td>
+<td>16</td>
+<td>Phụ lục VII: vị thuốc cổ truyền</td>
+<td>Còn hiệu lực đến 31/12/2026; bị thay/sửa bởi TT 45/2026 từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/7-phulucvii-vithuoccotruyen-final.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/7-phulucvii-vithuoccotruyen-final.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT28-2025_PL08_ho_so_tong_the.pdf</code></td>
+<td>7</td>
+<td>Phụ lục VIII: hồ sơ tổng thể</td>
+<td>Đi cùng TT 28/2025</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/8-phulucviii-hosotongthe.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/8-phulucviii-hosotongthe.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT28-2025_PL09_phan_loai_ton_tai.pdf</code></td>
+<td>1</td>
+<td>Phụ lục IX: phân loại tồn tại</td>
+<td>Còn hiệu lực đến 31/12/2026; bị thay/sửa bởi TT 45/2026 từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/9-phulucix-phanloaitontai-final.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/9-phulucix-phanloaitontai-final.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT28-2025_PL10_bieu_mau.pdf</code></td>
+<td>18</td>
+<td>Phụ lục X: biểu mẫu</td>
+<td>Còn hiệu lực đến 31/12/2026; bị thay/sửa bởi TT 45/2026 từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/10-phulucx-bieumau-final.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/10-phulucx-bieumau-final.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT28-2025_PL11_ghi_dang_bao_che.pdf</code></td>
+<td>12</td>
+<td>Phụ lục XI: ghi dạng bào chế, phạm vi</td>
+<td>Còn hiệu lực đến 31/12/2026; bị thay/sửa bởi TT 45/2026 từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/11-phulucxi-cachghidangbaoche.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/11-phulucxi-cachghidangbaoche.signed.pdf</a></td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="dm-văn-bản-sửa-đổi">Văn bản sửa đổi</h4>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Trang</th>
+<th>Nội dung, cơ quan</th>
+<th>Tình trạng tại 26/12/2026</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TT45-2026_sua_TT28.pdf</code></td>
+<td>15</td>
+<td>TT 45/2026/TT-BYT, Bộ Y tế, ký 01/11/2026: sửa TT 28/2025 và điểm c khoản 1 Điều 7 TT 18/2019</td>
+<td><strong>Chưa có hiệu lực</strong>, từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/45-byt.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/45-byt.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT45-2026_phu_luc_6.pdf</code></td>
+<td>96</td>
+<td>Phụ lục VI (thuốc cổ truyền), bản mới</td>
+<td>Từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_6.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_6.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT45-2026_phu_luc_7.pdf</code></td>
+<td>17</td>
+<td>Phụ lục VII (vị thuốc cổ truyền), bản mới</td>
+<td>Từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_7.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_7.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT45-2026_phu_luc_9.pdf</code></td>
+<td>3</td>
+<td>Phụ lục IX (phân loại tồn tại), bản mới</td>
+<td>Từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_9.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_9.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT45-2026_phu_luc_10.pdf</code></td>
+<td>20</td>
+<td>Phụ lục X (biểu mẫu), bản mới</td>
+<td>Từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_10.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_10.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT45-2026_phu_luc_11.pdf</code></td>
+<td>14</td>
+<td>Phụ lục XI, bản mới</td>
+<td>Từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_11.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_11.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT45-2026_phu_luc_12.pdf</code></td>
+<td>21</td>
+<td>Phụ lục XII: GMP thuốc nghiên cứu, thử lâm sàng (mới)</td>
+<td>Từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_12.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_12.signed.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT45-2026_phu_luc_13.pdf</code></td>
+<td>17</td>
+<td>Phụ lục XIII: GMP thuốc phóng xạ tại cơ sở khám chữa bệnh (mới)</td>
+<td>Từ 01/01/2027</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_13.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/phu_luc_13.pdf</a></td>
+</tr>
+<tr>
+<td><code>VBHN20-2026_TT28_hop_nhat_TT45.pdf</code></td>
+<td>36</td>
+<td>Văn bản hợp nhất 20/2026/VBHN-TT-BYT, 30/11/2026: thân TT 28 đã gộp TT 45 (không gồm phụ lục)</td>
+<td>Chú ý: chứa cả nội dung <strong>chưa</strong> có hiệu lực; xem chú thích cuối trang</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/20-vbhn-byt.signed.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/20-vbhn-byt.signed.pdf</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="dm-2-glp">2. GLP</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Trang</th>
+<th>Nội dung, cơ quan</th>
+<th>Tình trạng tại 26/12/2026</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TT04-2018_GLP_congbao.pdf</code></td>
+<td>95</td>
+<td>TT 04/2018/TT-BYT, 09/02/2018, hiệu lực 26/03/2018: GLP; Phụ lục I (WHO, phòng kiểm nghiệm), II (OECD), III, IV, V</td>
+<td>Còn hiệu lực, đã sửa bởi TT 08/2020 và TT 36/2025; file này là <strong>bản gốc</strong></td>
+<td><a href="https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/2/26096/21728-1-2018459-46004-2018-tt-byt.pdf">https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/2/26096/21728-1-2018459-46004-2018-tt-byt.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT08-2020_sua_TT04_congbao.pdf</code></td>
+<td>3</td>
+<td>TT 08/2020/TT-BYT, 27/05/2020, hiệu lực sau 45 ngày (11/07/2020). File Công báo không kèm biểu mẫu</td>
+<td>Còn hiệu lực</td>
+<td><a href="https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/5/31707/31912-1-2020729-73008-2020-tt-byt.pdf">https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/5/31707/31912-1-2020729-73008-2020-tt-byt.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT08-2020_sua_TT04_datafiles.pdf</code></td>
+<td>3</td>
+<td>Cùng văn bản, bản từ datafiles</td>
+<td>Bản đối chiếu</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/10/08-byt.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/10/08-byt.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT36-2025_sua_TT04.pdf</code></td>
+<td>3</td>
+<td>TT 36/2025/TT-BYT, 28/07/2025: phân cấp báo cáo thay đổi cho Sở Y tế</td>
+<td>Hiệu lực 11/09/2025</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/36-byt.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/36-byt.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT36-2025_sua_TT04_phu_luc.pdf</code></td>
+<td>5</td>
+<td>Mẫu 04, 05 mới</td>
+<td>Hiệu lực 11/09/2025</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/36-byt-kem.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/36-byt-kem.pdf</a></td>
+</tr>
+<tr>
+<td><code>WHO_TRS1052_Annex4_GPPQCL_2024.pdf</code></td>
+<td>88</td>
+<td>WHO, TRS 1052 Annex 4 (2024): thực hành tốt phòng kiểm nghiệm chất lượng dược phẩm (tiếng Anh)</td>
+<td>Bản WHO mới nhất tôi tìm thấy</td>
+<td><a href="https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/trs1052_annex4.pdf">https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/trs1052_annex4.pdf</a></td>
+</tr>
+<tr>
+<td><code>WHO_TRS957_Annex1_GPPQCL_2010_da_thay_the.pdf</code></td>
+<td>49</td>
+<td>WHO, TRS 957 Annex 1 (2010): bản đề cương trích dẫn</td>
+<td>WHO đã thay bằng bản 2024</td>
+<td><a href="https://www.who.int/publications/m/item/trs957-annex1">https://www.who.int/publications/m/item/trs957-annex1</a></td>
+</tr>
+<tr>
+<td><code>OECD_GLP_Principles_1998.pdf</code></td>
+<td>41</td>
+<td>OECD Principles of GLP, ENV/MC/CHEM(98)17 (tiếng Anh)</td>
+<td>Bộ nguyên tắc sửa 1997, công bố 1998</td>
+<td><a href="https://www.oecd.org/en/publications/oecd-principles-on-good-laboratory-practice_9789264078536-en.html">https://www.oecd.org/en/publications/oecd-principles-on-good-laboratory-practice_9789264078536-en.html</a></td>
+</tr>
+<tr>
+<td><code>WHO_TDR_GLP_handbook_2nd_2009.pdf</code></td>
+<td>328</td>
+<td>Sổ tay GLP của WHO/TDR, tái bản 2 (nghiên cứu phi lâm sàng)</td>
+<td>Tài liệu đào tạo, không phải quy phạm; ngoài đề cương</td>
+<td><a href="https://tdr.who.int/publications/m/item/2009-01-01-handbook-good-laboratory-practice-2nd-edition-">https://tdr.who.int/publications/m/item/2009-01-01-handbook-good-laboratory-practice-2nd-edition-</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="dm-3-who-gmp">3. WHO GMP</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Trang</th>
+<th>Nội dung, cơ quan</th>
+<th>Tình trạng tại 26/12/2026</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>WHO_TRS986_Annex2_GMP_main_principles_2014.pdf</code></td>
+<td>60</td>
+<td>WHO, TRS 986 Annex 2 (2014): GMP, nguyên tắc chính (tiếng Anh)</td>
+<td>Không tìm thấy bản "main principles" mới hơn. Một số phụ lục chuyên đề có bản mới (vô trùng TRS 1044, thẩm định TRS 1019)</td>
+<td><a href="https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/inspections/trs986annex2.pdf">https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/inspections/trs986annex2.pdf</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="dm-4-gmp-thực-phẩm-bảo-vệ-sức-khỏe-đề-cương-số-6">4. GMP thực phẩm bảo vệ sức khỏe (đề cương số 6)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Trang</th>
+<th>Nội dung, cơ quan</th>
+<th>Tình trạng tại 26/12/2026</th>
+<th>Nguồn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TT18-2019_GMP_TPBVSK.pdf</code></td>
+<td>95</td>
+<td>TT 18/2019/TT-BYT, 17/07/2019, bản gốc</td>
+<td>Còn hiệu lực, <strong>đã sửa nhiều lần</strong></td>
+<td><a href="https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/7/29349/27463-1-2019609-61018-2019-tt-byt.pdf">https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/7/29349/27463-1-2019609-61018-2019-tt-byt.pdf</a></td>
+</tr>
+<tr>
+<td><code>VBHN03-2021_TT18_GMP_TPBVSK.pdf</code></td>
+<td>94</td>
+<td>VBHN 03/VBHN-BYT, 08/02/2021: gộp sửa đổi của TT 29/2020</td>
+<td>Chưa gộp TT 17/2023 và TT 45/2026</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/09/03byt.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/09/03byt.pdf</a></td>
+</tr>
+<tr>
+<td><code>TT17-2023_sua_doi_van_ban_ATTP.pdf</code></td>
+<td>52</td>
+<td>TT 17/2023/TT-BYT: Điều 3 sửa TT 18/2019; Điều 7 bãi bỏ một số mục phụ lục. File là ảnh quét (tôi đọc bằng OCR)</td>
+<td>Hiệu lực 09/11/2023</td>
+<td><a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/10/17-byt.pdf">https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/10/17-byt.pdf</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="dm-5-không-tải-được-hoặc-chỉ-mua-mượn">5. Không tải được hoặc chỉ mua, mượn</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tài liệu trong đề cương</th>
+<th>Lý do, cách lấy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ĐH Dược Hà Nội (2017), <em>Thực hành tốt phòng thí nghiệm (GLP)</em></td>
+<td>Giáo trình có bản quyền; mượn thư viện trường hoặc mua tại trường</td>
+</tr>
+<tr>
+<td>Bộ Y tế (2005), bản dịch WHO GMP 2004</td>
+<td>Bản in cũ, đã lạc hậu; mượn thư viện. Thay bằng Phụ lục I TT 28/2025</td>
+</tr>
+<tr>
+<td>Bộ Y tế (2014), bản dịch Annex 2 TRS 986</td>
+<td>Tôi không tìm bản in này. Dùng bản tiếng Anh TRS 986 và Phụ lục I TT 28/2025 (tiếng Việt, mục lục trùng cấu trúc)</td>
+</tr>
+<tr>
+<td>Joseph D. Nally (2007), <em>Good Manufacturing Practices for Pharmaceuticals</em>, Informa Healthcare</td>
+<td>Sách thương mại; mua từ nhà xuất bản (nay thuộc Taylor &amp; Francis/CRC) hoặc mượn thư viện</td>
+</tr>
+<tr>
+<td>WHO (2004-2023), <em>WHO GMP for pharmaceutical products</em> (cả bộ phụ lục)</td>
+<td>Chỉ tải phần nguyên tắc chính; phụ lục chuyên đề tra trên who.int</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ghi chú: Cục Quản lý Dược có đăng bản dịch tiếng Việt hai phụ lục WHO (vô trùng, HVAC), chưa tải: <a href="https://dav.gov.vn/cong-bo-ban-dich-cac-annex-cap-nhat-huong-dan-thuc-hanh-tot-san-xuat-thuoc-cua-to-chuc-y-te-the-gioigmp-who-n4391.html">https://dav.gov.vn/cong-bo-ban-dich-cac-annex-cap-nhat-huong-dan-thuc-hanh-tot-san-xuat-thuoc-cua-to-chuc-y-te-the-gioigmp-who-n4391.html</a>. Một lượt tải từ one.oecd.org bị từ chối (403) và một đường dẫn TDR sai (404); đã lấy được từ trang công khai chính thức khác ở bảng trên.</p></details></section>
+<section class=box><h2>Mục lục bài học</h2><ul><li><a href="#bh-0-ba-điều-phải-nhớ-trước">0. Ba điều phải nhớ trước</a></li><li><a href="#bh-1-khái-niệm-nền">1. Khái niệm nền</a></li><li><a href="#bh-2-gmp">2. GMP</a></li><li><a href="#bh-3-glp">3. GLP</a></li><li><a href="#bh-4-tt-18-2019-thực-phẩm-bảo-vệ-sức-khỏe">4. TT 18/2019 (thực phẩm bảo vệ sức khỏe)</a></li><li><a href="#bh-5-tình-huống-mẫu">5. Tình huống mẫu</a></li><li><a href="#bh-6-lộ-trình-đọc-khoảng-10-buổi-gợi-ý">6. Lộ trình đọc (khoảng 10 buổi, gợi ý)</a></li><li><a href="#bh-7-câu-hỏi-tự-kiểm-tra">7. Câu hỏi tự kiểm tra</a></li></ul><p><a href="bai-tap.html?mon=gmp-glp">Làm câu hỏi của môn này</a></p></section>
+<h2 id=de-cuong>Đề cương</h2><p class=note>Nguyên văn TOM_TAT_hoc_tap.md. Một số ghi chú hiệu lực trong file này đã cũ; lấy theo danh mục và chip màu.</p>
+<p>Nguồn: hai bản đề cương (tiếng Việt và tiếng Anh) trong thư mục này. Phần ghi <strong>[Gợi ý]</strong> là đề xuất thêm, không có trong đề cương.</p>
+<h3 id="dc-1-thông-tin-học-phần">1. Thông tin học phần</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Mục</th>
+<th>Nội dung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tên</td>
+<td>Thực hành tốt sản xuất thuốc và thực hành tốt phòng thí nghiệm (GMP &amp; GLP)</td>
+</tr>
+<tr>
+<td>Mã / tín chỉ</td>
+<td>DHA0101092 / 2 TC</td>
+</tr>
+<tr>
+<td>Giờ trên lớp</td>
+<td>30: lý thuyết 26, bài tập 4, thực hành 0, seminar 0</td>
+</tr>
+<tr>
+<td>Tiên quyết</td>
+<td>Bào chế và sinh dược học 1, 2; Kiểm nghiệm thuốc</td>
+</tr>
+<tr>
+<td>Học trước</td>
+<td>Để trống (bản tiếng Anh ghi "Nil")</td>
+</tr>
+<tr>
+<td>Phụ trách</td>
+<td>Khoa Bào chế - Công nghệ dược phẩm; bộ môn Bào chế, phối hợp Hóa phân tích và độc chất</td>
+</tr>
+<tr>
+<td>Đối tượng</td>
+<td>Đại học ngành Dược, từ khóa K77; định hướng Công nghiệp dược, Đảm bảo chất lượng thuốc</td>
+</tr>
+<tr>
+<td>Loại</td>
+<td>Kiến thức ngành và chuyên ngành, bắt buộc</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="dc-2-chuẩn-đầu-ra">2. Chuẩn đầu ra</h3>
+<ul>
+<li><strong>CLO1:</strong> vận dụng khái niệm, vai trò, ý nghĩa, yêu cầu và nội dung cơ bản của GMP vào thiết kế, xây dựng, vận hành, bảo trì dây chuyền sản xuất thuốc, tuân thủ khuyến nghị của WHO.</li>
+<li><strong>CLO2:</strong> vận dụng các nội dung tương ứng của GLP vào thiết lập, vận hành phòng kiểm nghiệm, tuân thủ quy định hiện hành của Bộ Y tế và khuyến nghị của OECD (đề cương viết "OCED"), WHO.</li>
+<li>Đóng góp cho PLO10.1 (PI10.1.1) và PLO10.5 (PI10.5.1), mức R.</li>
+</ul>
+<h3 id="dc-3-nội-dung-và-đánh-giá">3. Nội dung và đánh giá</h3>
+<p><strong>Nội dung:</strong> đề cương chỉ mô tả chung: nguyên tắc và quy định quốc tế trong sản xuất thuốc và quản lý phòng thí nghiệm, nhấn mạnh khuyến nghị của WHO, phục vụ R&amp;D, sản xuất, đảm bảo chất lượng. <strong>Không có danh sách chương/bài hay phân bổ giờ theo bài.</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Thành phần</th>
+<th>Trọng số</th>
+<th>Hình thức</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1 Chuyên cần</td>
+<td>0%</td>
+<td>Điểm danh; nghỉ quá 20% thời lượng lý thuyết thì không được thi</td>
+</tr>
+<tr>
+<td>A2 Thường xuyên</td>
+<td>30% (điểm trung bình 2 bài)</td>
+<td>GMP: trắc nghiệm hoặc bài tập; GLP: trắc nghiệm</td>
+</tr>
+<tr>
+<td>A6 Thi hết học phần</td>
+<td>70%</td>
+<td>Tự luận 60 phút, <strong>được dùng tài liệu</strong>; CLO1, CLO2</td>
+</tr>
+</tbody>
+</table></div>
+<p>Đề thi tập trung vào vận dụng GMP và GLP trong thiết kế, xây dựng, vận hành, bảo trì dây chuyền sản xuất và phòng kiểm nghiệm.</p>
+<h3 id="dc-4-tài-liệu-trong-đề-cương">4. Tài liệu trong đề cương</h3>
+<p><strong>Giáo trình</strong></p>
+<ol>
+<li>Trường ĐH Dược Hà Nội (2017). <em>Thực hành tốt phòng thí nghiệm (GLP).</em></li>
+<li>Bộ Y tế (2005). <em>Thực hành tốt sản xuất thuốc</em>, bản dịch "WHO good manufacturing practices 2004".</li>
+<li>Bộ Y tế (2014). <em>Thực hành tốt sản xuất dược phẩm</em>, dịch từ Annex 2, WHO TRS 986.</li>
+</ol>
+<p><strong>Tham khảo</strong></p>
+<ol start="4">
+<li>WHO (2004-2023). <em>WHO good manufacturing practices for pharmaceutical products.</em></li>
+<li>Thông tư 04/2018/TT-BYT về thực hành tốt phòng thí nghiệm.</li>
+<li>Thông tư 18/2019/TT-BYT về GMP trong sản xuất, kinh doanh <strong>thực phẩm bảo vệ sức khỏe</strong> (không phải GMP thuốc).</li>
+<li>Joseph D. Nally (2007). <em>Good manufacturing practices for pharmaceuticals.</em> Informa Healthcare.</li>
+<li>WHO (2010)<span class="chip old" title="thực hành tốt phòng kiểm nghiệm; theo danh mục môn GMP · kiểm 26/12/2026">đã được thay bởi TRS 1052 (2024) [chưa gắn nhãn]</span>. <em>WHO good practices for pharmaceutical quality control laboratories.</em></li>
+</ol>
+<h3 id="dc-5-cập-nhật-văn-bản-pháp-quy">5. Cập nhật văn bản pháp quy</h3>
+<p>Theo tra cứu ngày <strong>26/12/2026</strong>, <strong>chưa đọc toàn văn</strong> các văn bản; cần đối chiếu bản chính thức trước khi trích dẫn.</p>
+<ul>
+<li><strong>GMP thuốc:</strong> TT 28/2025/TT-BYT thay TT 35/2018/TT-BYT<span class="chip old" title="theo danh mục môn GMP (Điều 20) · kiểm 26/12/2026">đã được thay bởi TT 28/2025 [chưa gắn nhãn]</span>.</li>
+<li><strong>TT 45/2026</strong> sửa đổi TT 28/2025, hiệu lực từ <strong>01/01/2027</strong>.</li>
+<li><strong>GLP:</strong> TT 04/2018/TT-BYT, đã được sửa đổi bởi TT 08/2020 và TT 36/2025. Đề cương chỉ nêu TT 04/2018.</li>
+</ul>
+<h3 id="dc-6-những-gì-cần-nắm">6. Những gì cần nắm</h3>
+<p>Theo chuẩn đầu ra:</p>
+<ul>
+<li>Khái niệm, vai trò, ý nghĩa, yêu cầu, nội dung cơ bản của GMP và GLP.</li>
+<li>Áp dụng GMP khi thiết kế, xây dựng, vận hành, bảo trì dây chuyền sản xuất thuốc.</li>
+<li>Áp dụng GLP khi thiết lập và vận hành phòng kiểm nghiệm.</li>
+</ul>
+<p><strong>[Gợi ý]</strong> Các chủ đề nên ôn, vì đề cương không liệt kê chi tiết:</p>
+<ul>
+<li>GMP: hệ thống chất lượng, nhân sự, nhà xưởng và thiết bị, vệ sinh, hồ sơ tài liệu, kiểm soát nhiễm chéo, thẩm định, sai lệch và CAPA, khiếu nại và thu hồi, tự thanh tra.</li>
+<li>GLP: tổ chức và quản lý, thiết bị và hiệu chuẩn, thuốc thử và chất chuẩn, quản lý mẫu, phương pháp phân tích, hồ sơ và toàn vẹn dữ liệu, kết quả ngoài tiêu chuẩn (OOS), an toàn.</li>
+<li>Vì thi được dùng tài liệu: lập mục lục tra nhanh cho từng văn bản và luyện giải tình huống.</li>
+</ul>
+<h3 id="dc-7-câu-hỏi-tự-kiểm-tra">7. Câu hỏi tự kiểm tra</h3>
+<p><strong>[Gợi ý]</strong> Toàn bộ câu hỏi dưới đây do người tóm tắt đặt ra, không phải đề của trường.</p>
+<ol>
+<li>GMP và GLP khác nhau thế nào về đối tượng và mục đích?</li>
+<li>Vì sao chỉ kiểm nghiệm thành phẩm không đủ bảo đảm chất lượng thuốc?</li>
+<li>Khi thiết kế một dây chuyền thuốc viên, bố trí luồng người và nguyên liệu thế nào để hạn chế nhiễm chéo?</li>
+<li>Thẩm định, đánh giá độ đạt chuẩn và hiệu chuẩn khác nhau ra sao?</li>
+<li>Một thiết bị sản xuất hỏng giữa lô: cần ghi nhận, đánh giá và xử lý gì?</li>
+<li>Thiết lập một phòng kiểm nghiệm đạt GLP cần những điều kiện nào về nhân sự, thiết bị, hồ sơ?</li>
+<li>Gặp kết quả ngoài tiêu chuẩn thì điều tra theo trình tự nào? Vì sao không được chỉ thử lại đến khi đạt?</li>
+<li>Chất chuẩn và thuốc thử cần được quản lý, truy xuất thế nào?</li>
+<li>TT 18/2019 có áp dụng cho nhà máy sản xuất thuốc không? Vì sao?</li>
+<li>Khi quy định trong nước đã thay đổi so với giáo trình, bạn căn cứ vào đâu và kiểm tra hiệu lực thế nào?</li>
+</ol>
+<h2 id=bai-hoc>Bài học chuyên sâu</h2><p>Soạn ngày 26/12/2026 từ các file trong <code>tai_lieu/</code> (danh mục: <code>tai_lieu/DANH_MUC.md</code>).</p>
+<p><strong>Quy ước:</strong> có ghi Điều/khoản/mục là đã đọc đoạn đó. <strong>[Suy luận]</strong> là diễn giải của tôi, không phải lời văn bản. <strong>[Chưa đọc]</strong> là phần tôi chỉ xem mục lục hoặc chưa mở.</p>
+<p><strong>Phạm vi đã đọc:</strong> tôi đọc chọn lọc, không đọc trọn các tài liệu. Đã đọc: phần lớn thân TT 28 (qua VBHN 20), Phụ lục IX cũ và mới; phần thân TT 04/2018 đến Điều 12, mục 18 Phụ lục I, Phụ lục IV; toàn văn TT 36/2025 và TT 08/2020; vài đoạn WHO TRS 986 và TRS 1052. Phụ lục II-VII, X, XI (TT 28), XII, XIII (TT 45), sổ tay TDR: <strong>[Chưa đọc]</strong>.</p>
+<hr />
+<h3 id="bh-0-ba-điều-phải-nhớ-trước">0. Ba điều phải nhớ trước</h3>
+<ol>
+<li><strong>Hôm nay (26/12/2026) áp dụng TT 28/2025 bản chưa sửa. Từ 01/01/2027 áp dụng thêm TT 45/2026.</strong> VBHN 20/2026 gộp cả hai, nên phải đọc chú thích cuối trang: đoạn nào ghi "có hiệu lực từ 01/01/2027" thì hiện chưa áp dụng. Hồ sơ nộp trước 01/01/2027 xử lý theo TT 28, trừ khi cơ sở đề nghị theo TT 45 (TT 45 Điều 15.3.a).</li>
+<li><strong>Đề cương đã cũ hơn pháp luật.</strong> Đề cương không nêu TT 28/2025, TT 45/2026, TT 08/2020, TT 36/2025. TT 18/2019 là GMP <strong>thực phẩm bảo vệ sức khỏe</strong>, không phải GMP thuốc.</li>
+<li><strong>"GLP" có hai nghĩa.</strong> Xem phần 3.1. Đây là chỗ dễ sai nhất.</li>
+</ol>
+<h3 id="bh-1-khái-niệm-nền">1. Khái niệm nền</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Khái niệm</th>
+<th>Nội dung</th>
+<th>Căn cứ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GMP</td>
+<td>Bộ nguyên tắc, tiêu chuẩn để thuốc được sản xuất <strong>và kiểm tra</strong> nhất quán theo tiêu chuẩn phù hợp mục đích sử dụng và giấy đăng ký lưu hành</td>
+<td>TT 28 Điều 2.1</td>
+</tr>
+<tr>
+<td>GMP trong quản lý chất lượng</td>
+<td>Phần của quản lý chất lượng; gồm cả sản xuất và kiểm tra chất lượng (QC); nhằm quản lý, giảm thiểu rủi ro</td>
+<td>TRS 986 mục 2.1</td>
+</tr>
+<tr>
+<td>Hệ thống chất lượng dược (PQS)</td>
+<td>Hệ thống bao trùm, tích hợp GMP và quản lý nguy cơ (QRM); lãnh đạo cấp cao chịu trách nhiệm cuối cùng</td>
+<td>TRS 986 mục 1.1-1.3</td>
+</tr>
+<tr>
+<td>QC</td>
+<td>Lấy mẫu, tiêu chuẩn, thử nghiệm, tổ chức và hồ sơ để không xuất dùng thứ chưa đạt; phải <strong>độc lập</strong> với sản xuất</td>
+<td>TRS 986 mục 17.1-17.3</td>
+</tr>
+<tr>
+<td>GLP (theo TT 04)</td>
+<td>Hệ thống chất lượng cho quá trình tổ chức và điều kiện tiến hành nghiên cứu phi lâm sàng: lập kế hoạch, thực hiện, giám sát, ghi, lưu, báo cáo</td>
+<td>TT 04 Điều 2.1</td>
+</tr>
+<tr>
+<td>Cơ sở thử nghiệm</td>
+<td>Cơ sở phân tích, kiểm nghiệm thuốc, nguyên liệu; gồm cả dịch vụ thử tương đương sinh học</td>
+<td>TT 04 Điều 2.3</td>
+</tr>
+<tr>
+<td>Tồn tại</td>
+<td>Sai lệch so với tiêu chuẩn GMP/GLP hoặc quy định pháp luật dược</td>
+<td>TT 28 Điều 2.3; TT 04 Điều 2.2</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Vì sao cần GMP khi đã có kiểm nghiệm?</strong> <strong>[Suy luận]</strong> Kiểm nghiệm chỉ thử một mẫu, và phép thử thường phá mẫu. Nhiễm chéo cục bộ hay trộn không đều có thể không rơi vào mẫu. Vì vậy phải kiểm soát cả quá trình, đúng tinh thần TRS 986 mục 1.5 và 2.1.</p>
+<h3 id="bh-2-gmp">2. GMP</h3>
+<h4 id="bh-2-1-cấu-trúc-tt-28-2025-theo-vbhn-20">2.1 Cấu trúc TT 28/2025 (theo VBHN 20)</h4>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Phần</th>
+<th>Nội dung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Điều 1-2</td>
+<td>Phạm vi, từ ngữ</td>
+</tr>
+<tr>
+<td>Điều 3-4</td>
+<td>Công bố, ban hành và áp dụng bộ tiêu chuẩn</td>
+</tr>
+<tr>
+<td>Điều 5-8</td>
+<td>Đánh giá để cấp Giấy chứng nhận đủ điều kiện kinh doanh dược</td>
+</tr>
+<tr>
+<td>Điều 9-12</td>
+<td>Duy trì: định kỳ, kiểm soát thay đổi, đột xuất</td>
+</tr>
+<tr>
+<td>Điều 13</td>
+<td>Cơ sở không thuộc diện cấp giấy (không vì mục đích thương mại)</td>
+</tr>
+<tr>
+<td>Điều 14-17</td>
+<td>Đánh giá cơ sở theo hồ sơ, thực tế tại cơ sở; công bố (<strong>[Chưa đọc kỹ]</strong>)</td>
+</tr>
+<tr>
+<td>Điều 18-19</td>
+<td>Đoàn đánh giá</td>
+</tr>
+<tr>
+<td>Điều 20-23</td>
+<td>Hiệu lực, chuyển tiếp, trách nhiệm</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="bh-2-2-chọn-bộ-tiêu-chuẩn-điều-3-4">2.2 Chọn bộ tiêu chuẩn (Điều 3, 4)</h4>
+<ul>
+<li>Thuốc, nguyên liệu thông thường: Phụ lục I (WHO) <strong>hoặc</strong> III (PIC/S) <strong>hoặc</strong> IV (EU) (Điều 4.1). Cũng được dùng GMP tương đương EU-GMP của cơ quan quản lý nghiêm ngặt (SRA) (Điều 4.7).</li>
+<li>Dẫn xuất máu, huyết tương người: Phụ lục II (Điều 4.2).</li>
+<li>Thuốc dược liệu: Phụ lục V; thuốc cổ truyền: Phụ lục VI; sơ chế, chế biến dược liệu: Phụ lục VII (Điều 4.3-4.6).</li>
+<li>Cập nhật của WHO, PIC/S, EU: 12 tháng nếu phải đổi nhà xưởng, thiết bị; 6 tháng nếu không (Điều 4.19).</li>
+<li><strong>Từ 01/01/2027:</strong> thuốc nghiên cứu, thử lâm sàng theo Phụ lục XII; thuốc phóng xạ sản xuất tại cơ sở khám chữa bệnh theo Phụ lục XIII (hạn đáp ứng chậm nhất 01/11/2028, TT 45 Điều 15.3.b).</li>
+</ul>
+<p><strong>Sản phẩm nguy cơ cao (Điều 4.10):</strong></p>
+<ul>
+<li>a) Kháng sinh betalactam, thuốc độc tế bào, hormone sinh dục nhóm tránh thai, vắc xin và sinh phẩm chứa vi sinh vật sống, thuốc phóng xạ...: <strong>dây chuyền riêng biệt</strong> (nhà xưởng, thiết bị, phụ trợ).</li>
+<li>b) Thuốc chống ung thư, hormone sinh dục, hoạt tính mạnh ngoài nhóm a: mức riêng biệt quyết định trên <strong>đánh giá nguy cơ</strong> và hướng dẫn EMA/WHO.</li>
+<li>Lời văn điểm a được TT 45 sửa; bản trên là bản hợp nhất, cần đối chiếu TT 28 gốc nếu áp dụng trước 2027.</li>
+</ul>
+<h4 id="bh-2-3-cốt-lõi-kỹ-thuật-who-trs-986-annex-2-đối-chiếu-phụ-lục-i-phần-i">2.3 Cốt lõi kỹ thuật (WHO TRS 986 Annex 2; đối chiếu Phụ lục I, Phần I)</h4>
+<p>Phụ lục I Phần I có 17 mục cùng cấu trúc với TRS 986, nên học song ngữ được:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Nhóm</th>
+<th>Mục</th>
+<th>Câu hỏi phải trả lời được</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hệ thống</td>
+<td>1 PQS, 2 GMP</td>
+<td>Ai chịu trách nhiệm? Sai lệch, CAPA, thay đổi, xem xét chất lượng sản phẩm</td>
+</tr>
+<tr>
+<td>Phòng ngừa</td>
+<td>3 Vệ sinh, 11 Vệ sinh cá nhân</td>
+<td>Nguồn ô nhiễm nào?</td>
+</tr>
+<tr>
+<td>Chứng minh</td>
+<td>4 Đánh giá, thẩm định</td>
+<td>DQ, IQ, OQ, PQ/PV là gì</td>
+</tr>
+<tr>
+<td>Phản hồi</td>
+<td>5 Khiếu nại, 6 Thu hồi, 8 Tự thanh tra</td>
+<td>Phát hiện và sửa thế nào</td>
+</tr>
+<tr>
+<td>Hợp đồng</td>
+<td>7</td>
+<td>Trách nhiệm không tự mất khi thuê ngoài</td>
+</tr>
+<tr>
+<td>Nguồn lực</td>
+<td>9 Nhân sự, 10 Đào tạo, 12 Nhà xưởng, 13 Thiết bị, 14 Nguyên vật liệu</td>
+<td>Đủ, đúng, truy xuất được</td>
+</tr>
+<tr>
+<td>Vận hành</td>
+<td>15 Hồ sơ, 16 Sản xuất, 17 QC</td>
+<td>Làm theo văn bản, ghi lại, độc lập kiểm tra</td>
+</tr>
+</tbody>
+</table></div>
+<p>Điểm cốt lõi:</p>
+<ul>
+<li><strong>PQS (1.5):</strong> sai lệch phải được báo cáo, điều tra nguyên nhân gốc, có CAPA và theo dõi hiệu quả (điểm s); thay đổi phải được đánh giá, phê duyệt <strong>trước</strong> khi làm và đánh giá lại sau (điểm n). Xem xét chất lượng sản phẩm thường làm hằng năm (1.10).</li>
+<li><strong>Thẩm định (4.3):</strong> DQ (thiết kế đúng yêu cầu GMP), IQ (lắp đặt đúng thiết kế), OQ (vận hành đúng thiết kế), PV/PQ (quy trình cho sản phẩm đạt một cách nhất quán). Có kế hoạch thẩm định tổng thể (4.2); không phải làm một lần (4.5).</li>
+<li><strong>Nhân sự chủ chốt (9.6):</strong> trưởng sản xuất và trưởng đơn vị chất lượng độc lập nhau; được uỷ việc nhưng không uỷ được trách nhiệm.</li>
+<li><strong>Nhà xưởng (12.1-12.3):</strong> thiết kế giảm nhầm lẫn, cho phép vệ sinh, tránh nhiễm chéo; khống chế bụi khi lấy mẫu, cân, trộn.</li>
+<li><strong>Hồ sơ (15.1, 15.3, 15.5):</strong> tạo bằng chứng và truy xuất; được phê duyệt, ký, ghi ngày; không để dùng nhầm bản cũ.</li>
+<li><strong>Chống nhiễm chéo (16.11-16.13):</strong> khu riêng; sản xuất theo chiến dịch kèm quy trình vệ sinh đã thẩm định; chốt gió, chênh áp; không khí tuần hoàn được xử lý; hệ kín; thử tồn dư; nhãn trạng thái vệ sinh. Định kỳ kiểm tra hiệu quả.</li>
+<li><strong>QC (17.12, 17.21):</strong> OOS phải được điều tra; mỗi lô thành phẩm có mẫu lưu.</li>
+</ul>
+<h4 id="bh-2-4-đánh-giá-và-phân-loại">2.4 Đánh giá và phân loại</h4>
+<p>Trình tự 6 bước (Điều 7.2): công bố quyết định → cơ sở trình bày → đánh giá từng dây chuyền → họp thông báo tồn tại → lập biên bản → báo cáo (trong 5 ngày làm việc). Đoàn được lập trong 05 ngày làm việc từ khi hồ sơ hợp lệ (Điều 6.2.b). Định kỳ <strong>3 năm</strong> (Điều 9.1).</p>
+<p><strong>Phân loại tồn tại (Phụ lục IX, giữ nguyên định nghĩa ở bản mới):</strong></p>
+<ul>
+<li><strong>Nghiêm trọng:</strong> gây hoặc có thể gây nguy cơ nghiêm trọng cho người dùng; <strong>gồm cả gian lận, giả mạo, sửa số liệu</strong>.</li>
+<li><strong>Nặng:</strong> có thể làm sản phẩm không đúng giấy phép lưu hành; sai lệch lớn; không tuân thủ quy trình xuất xưởng; người có thẩm quyền không đủ năng lực; hoặc nhiều lỗi nhỏ cộng lại.</li>
+<li><strong>Nhẹ:</strong> còn lại.</li>
+</ul>
+<p><strong>Mức đáp ứng: hai bản khác nhau</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Mức</th>
+<th>Đến 31/12/2026 (TT 28 PL IX)</th>
+<th>Từ 01/01/2027 (TT 45 PL IX mục III)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Không nghiêm trọng, không nặng</td>
+<td>Như cũ</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Không nghiêm trọng, 1-6 nặng</td>
+<td>Như cũ</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Không nghiêm trọng, 7-14 nặng</td>
+<td>Cơ sở <strong>từ 2 dây chuyền</strong>, không nghiêm trọng, 7-13 nặng; dây chuyền nào trực tiếp ≥7 nặng thì dây chuyền đó ở mức 4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>≥1 nghiêm trọng và/hoặc ≥15 nặng</td>
+<td>1 dây chuyền: ≥1 nghiêm trọng hoặc ≥7 nặng. Từ 2 dây chuyền: ≥1 nghiêm trọng hoặc ≥14 nặng. Dây chuyền trực tiếp ≥7 nặng: mức 4</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Hậu quả (Điều 8, lần đầu):</strong> mức 1: cấp giấy; mức 2: khắc phục, nộp bằng chứng, cơ quan đánh giá; mức 3: như mức 2 nhưng đánh giá <strong>thực tế</strong> việc khắc phục; mức 4: thông báo không đáp ứng, không cấp. Nộp khắc phục trong 6 tháng; quá hạn, hoặc sau 12 tháng vẫn chưa đạt, hồ sơ hết giá trị (Điều 8.2.d).</p>
+<p><strong>Đánh giá duy trì, mức 2 (Điều 10.2):</strong> nộp báo cáo khắc phục trong <strong>45 ngày</strong>; cơ quan đánh giá trong 20 ngày. Điều này được TT 45 sửa lời văn từ 2027.</p>
+<p><strong>Thay đổi từ 2027 cần biết:</strong> Điều 11 (kiểm soát thay đổi) và Điều 12 (đánh giá đột xuất) được viết lại. Theo bản mới: đánh giá đột xuất khi có lô bị thu hồi mức 1, ADR nghiêm trọng liên quan chất lượng, vi phạm nghiêm trọng, không nộp báo cáo duy trì... (Điều 12.2); cơ sở mức 3 hoặc 4 bị đánh giá đột xuất ít nhất 1 lần trong 3 năm (Điều 12.3). Nên so sánh với Điều 11, 12 của TT 28 gốc khi học.</p>
+<h3 id="bh-3-glp">3. GLP</h3>
+<h4 id="bh-3-1-hai-bộ-tiêu-chuẩn-khác-bản-chất">3.1 Hai bộ tiêu chuẩn khác bản chất</h4>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Phụ lục I TT 04: WHO</th>
+<th>Phụ lục II TT 04: OECD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tên thực chất</td>
+<td>Thực hành tốt <strong>phòng kiểm nghiệm</strong> dược phẩm</td>
+<td>GLP cho thử nghiệm <strong>phi lâm sàng</strong> về an toàn</td>
+</tr>
+<tr>
+<td>Đối tượng</td>
+<td>QC lô thuốc, nguyên liệu</td>
+<td>Nghiên cứu an toàn sức khỏe, môi trường</td>
+</tr>
+<tr>
+<td>Đơn vị công việc</td>
+<td>Mẫu → phiếu kiểm nghiệm</td>
+<td>Nghiên cứu → kế hoạch → báo cáo cuối</td>
+</tr>
+<tr>
+<td>Vai trò đặc trưng</td>
+<td>Kiểm nghiệm viên, quản lý chất lượng</td>
+<td>Lãnh đạo cơ sở, <strong>Study Director</strong>, Đảm bảo chất lượng (QAU)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ai theo bộ nào (Điều 4):</strong> cơ sở kiểm nghiệm thuốc, nguyên liệu được chọn I hoặc II (khoản 1). Vắc xin, sinh phẩm y tế, sản phẩm từ máu, dịch vụ thử tương đương sinh học <strong>phải theo II</strong> (khoản 2). Cập nhật: 12 tháng nếu đổi thiết bị, cơ sở vật chất; 6 tháng nếu khác, tính từ khi công bố trên cổng Bộ Y tế/Cục QLD (khoản 3).</p>
+<p><strong>Bản WHO nào?</strong> Phụ lục I dịch bản hướng dẫn thời ISO/IEC 17025:2005 <strong>[Suy luận: tương ứng TRS 957<span class="chip old" title="thực hành tốt phòng kiểm nghiệm; theo danh mục môn GMP · kiểm 26/12/2026">đã được thay bởi TRS 1052 (2024) [chưa gắn nhãn]</span> Annex 1, 2010]</strong>. WHO đã có TRS 1052 Annex 4 (2024). Theo Điều 3.2 và 4.3, mốc áp dụng cập nhật tính từ khi Bộ Y tế/Cục QLD công bố. Tôi <strong>không tìm thấy</strong> văn bản công bố chính thức cho bản 2024. Khi làm bài: nêu bản trong TT 04 là căn cứ pháp lý, bản 2024 là tham khảo quốc tế mới.</p>
+<h4 id="bh-3-2-cấu-trúc-phụ-lục-i-who">3.2 Cấu trúc Phụ lục I (WHO)</h4>
+<ol>
+<li>Quản lý và hạ tầng: tổ chức, quản lý chất lượng, tài liệu, hồ sơ, dữ liệu, nhân sự, nhà xưởng, thiết bị, hợp đồng (mục 1-9).</li>
+<li>Vật liệu: thuốc thử, chất đối chiếu, hiệu chuẩn và thẩm định thiết bị, truy xuất (10-13).</li>
+<li>Quy trình: nhận mẫu, hồ sơ kiểm nghiệm, thẩm định quy trình phân tích, thử nghiệm, đánh giá kết quả, phiếu kiểm nghiệm, mẫu lưu (14-20).</li>
+<li>An toàn (21).</li>
+</ol>
+<p><strong>Đường đi của một mẫu:</strong> nhận, mã hóa → phân công → thuốc thử, chất chuẩn còn hạn, truy xuất được → thiết bị đã hiệu chuẩn, đạt tính phù hợp hệ thống → ghi dữ liệu gốc → đánh giá → soát xét → phiếu kiểm nghiệm → lưu mẫu, hồ sơ.</p>
+<h4 id="bh-3-3-xử-lý-oos-trọng-tâm">3.3 Xử lý OOS (trọng tâm)</h4>
+<p><strong>Theo TT 04, Phụ lục I, Phần 3, mục 18:</strong></p>
+<ol>
+<li>Trước khi thử lại, người quản lý cùng kiểm nghiệm viên rà soát (18.2): đúng quy trình; dữ liệu gốc; tính toán; thiết bị và tính phù hợp hệ thống; hóa chất, chất chuẩn; dụng cụ; <strong>không bỏ dung dịch mẫu</strong> đến khi điều tra xong.</li>
+<li>Chỉ loại kết quả khi xác định chắc chắn có sai sót gây ra nó (18.3).</li>
+<li>Không rõ nguyên nhân: kiểm nghiệm viên khác, giỏi hơn, thử lại; xác nhận thêm bằng phương pháp đã thẩm định khác nếu có (18.3).</li>
+<li>Phải có SOP, quy định số lần thử lại theo thống kê; có CAPA (18.4). Báo cáo <strong>tất cả</strong> kết quả riêng lẻ (18.5).</li>
+</ol>
+<p><strong>Bản WHO 2024 (TRS 1052 mục 6.75-6.83)</strong> cùng logic, thêm: xét kiểm định giả thuyết để tìm nguyên nhân (6.79), người giám sát phê duyệt kết luận (6.82), lãnh đạo xem xét định kỳ xu hướng OOS (6.83). Mẫu lưu đủ cho ít nhất hai lần phân tích lại (6.98).</p>
+<h4 id="bh-3-4-lõi-oecd-phụ-lục-ii">3.4 Lõi OECD (Phụ lục II)</h4>
+<p>10 nhóm: tổ chức và nhân sự; đảm bảo chất lượng; cơ sở vật chất; thiết bị, vật liệu, thuốc thử; hệ thống thử nghiệm; mẫu thử và mẫu đối chiếu; SOP; thực hiện thử nghiệm; báo cáo; lưu trữ.</p>
+<ul>
+<li>Lãnh đạo cơ sở chỉ định Study Director trước khi nghiên cứu bắt đầu (OECD mục II.1.1).</li>
+<li>QAU theo dõi, kiểm tra theo nghiên cứu, theo cơ sở vật chất, theo quá trình (PL II mục 2.2.1.c).</li>
+<li><strong>[Suy luận]</strong> QAU phải độc lập với người làm nghiên cứu mình kiểm tra; khi học hãy đọc mục 2.1 của OECD để lấy lời văn chính xác.</li>
+</ul>
+<h4 id="bh-3-5-đánh-giá-glp-theo-tt-04-đã-gộp-sửa-đổi">3.5 Đánh giá GLP theo TT 04 (đã gộp sửa đổi)</h4>
+<ul>
+<li>Nộp Cục QLD; lập đoàn trong 05 ngày, đánh giá trong 15 ngày (Điều 6.3). Cơ sở phải <strong>kiểm nghiệm thực tế</strong> khi đoàn đánh giá (Điều 7.1.c).</li>
+<li><strong>3 mức</strong> (PL IV): 1: không nghiêm trọng, không nặng; 2: không nghiêm trọng, có nặng; 3: có nghiêm trọng (không đạt).</li>
+<li>Định kỳ <strong>3 năm</strong> (Điều 9.1). Quá 45 ngày kể từ hạn mà không nộp hồ sơ định kỳ: đánh giá đột xuất, thanh tra (Điều 9.5, <strong>bản TT 08/2020</strong>; bản gốc 2018 đề cập thu hồi giấy, đừng trích bản cũ).</li>
+<li>Định kỳ mức 2: khắc phục trong 45 ngày; quá 90 ngày không báo cáo hoặc vẫn không đạt thì thông báo không đáp ứng (Điều 10.2). Cơ sở mức 2 bị đánh giá đột xuất ít nhất 1 lần/3 năm (Điều 12.2.b).</li>
+<li><strong>Thay đổi (Điều 11.1):</strong> (a) thuộc điểm b khoản 1 Điều 36 Luật Dược: xin cấp giấy; (b, c) đổi vị trí, thêm phòng thí nghiệm mới: Cục QLD đánh giá thực tế; (d, đ, e) mở rộng, sửa lớn, đổi hệ phụ trợ: <strong>từ 11/09/2025 nộp Sở Y tế</strong> (TT 36/2025). Sở đồng ý trong 07 ngày làm việc nếu đạt; khắc phục trong 45 ngày nếu chưa đạt.</li>
+<li>TT 04 còn dẫn Nghị định 54/2017. <strong>[Suy luận]</strong> nay phải đối chiếu Nghị định 163/2025 (mẫu mới của TT 36 đã dẫn NĐ 163). Tôi chưa đọc NĐ 163.</li>
+</ul>
+<h3 id="bh-4-tt-18-2019-thực-phẩm-bảo-vệ-sức-khỏe">4. TT 18/2019 (thực phẩm bảo vệ sức khỏe)</h3>
+<ul>
+<li>Đọc VBHN 03/2021, sau đó đọc TT 17/2023 Điều 3 (thay Điều 4 về nhập khẩu, sửa mục 7.II phần VII phụ lục) và Điều 7 (bỏ một số mục phụ lục), và TT 45/2026 Điều 15.2 (từ 2027, sửa điểm c khoản 1 Điều 7).</li>
+<li>Cơ sở trong nước: điều kiện an toàn thực phẩm theo NĐ 15/2018 và nguyên tắc GMP tại Điều 3.1.</li>
+<li>Cơ sở đã đạt GMP <strong>thuốc dược liệu, thuốc cổ truyền</strong> còn hiệu lực được sản xuất thực phẩm bảo vệ sức khỏe cùng dạng bào chế, không phải xin giấy GMP thực phẩm (Điều 3.3). Xem thêm TT 28 Điều 4.12, 4.15-4.17 về các trường hợp dùng chung dây chuyền.</li>
+</ul>
+<h3 id="bh-5-tình-huống-mẫu">5. Tình huống mẫu</h3>
+<p><em>Các tình huống do tôi đặt ra. Phân loại mức độ tồn tại trên thực tế do đoàn đánh giá quyết định.</em></p>
+<p><strong>TH1. Kiểm nghiệm viên được kết quả định lượng 93,8% (giới hạn 95-105%), tiêm lại 3 lần đến khi ra 97% rồi chỉ ghi số 97%.</strong>
+Sai: thử lại trước khi điều tra, chọn kết quả, bỏ dữ liệu (TT 04 PL I mục 18.2-18.5; TRS 1052 6.76-6.81). Là che giấu số liệu, thuộc nhóm <strong>tồn tại nghiêm trọng</strong> (PL IV: gian lận, sửa số liệu) → phòng kiểm nghiệm có nguy cơ xếp mức 3. Làm đúng: giữ dung dịch mẫu, báo quản lý, rà soát, điều tra, ghi mọi kết quả, CAPA.</p>
+<p><strong>TH2. Cơ sở một dây chuyền có 8 tồn tại nặng, 0 nghiêm trọng.</strong>
+Biên bản ký theo quy định hiện hành (2026): mức 3 (7-14). Theo PL IX mới (từ 2027): <strong>mức 4</strong>. Cần kiểm tra quy định chuyển tiếp theo ngày nộp hồ sơ (TT 45 Điều 15.3.a). Cùng một cơ sở, hậu quả khác hẳn.</p>
+<p><strong>TH3. Công ty muốn sản xuất cephalosporin chung phòng dập viên với thuốc hạ sốt, vệ sinh kỹ giữa hai lô.</strong>
+Không được: betalactam phải dây chuyền riêng biệt (Điều 4.10.a). Vệ sinh theo chiến dịch không thay được yêu cầu này. Nếu là thuốc hoạt tính mạnh không thuộc nhóm a thì mới bàn đến đánh giá nguy cơ (4.10.b).</p>
+<p><strong>TH4. Phòng kiểm nghiệm đạt GLP phá tường mở rộng khu HPLC (10/2026).</strong>
+Thuộc Điều 11.1.d/đ: nộp báo cáo thay đổi theo Mẫu 05 mới cho <strong>Sở Y tế</strong> nơi đặt phòng thí nghiệm (TT 36/2025). Nếu chuyển phòng sang vị trí khác cùng địa điểm (11.1.b): Cục QLD.</p>
+<p><strong>TH5. Máy dập viên hỏng giữa lô, thợ thay chày khác rồi chạy tiếp, không ghi.</strong>
+Vi phạm: sai lệch phải ghi, điều tra (TRS 986 1.5.s, 2.1.f); thay đổi phải được phê duyệt trước (1.5.n); hồ sơ lô phải truy xuất được (2.1.g). Xử lý: dừng, biệt trữ phần sản phẩm liên quan, lập phiếu sai lệch, đánh giá ảnh hưởng (mảnh vỡ, độ đồng đều), QA quyết định, CAPA. <strong>[Suy luận]</strong> ở phần biện pháp cụ thể.</p>
+<h3 id="bh-6-lộ-trình-đọc-khoảng-10-buổi-gợi-ý">6. Lộ trình đọc (khoảng 10 buổi, gợi ý)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Buổi</th>
+<th>Đọc</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Phần 0-1 ở đây; TRS 986 mục 1-2</td>
+</tr>
+<tr>
+<td>2</td>
+<td>TRS 986 / PL I mục 12-14, 16 (vẽ luồng người, nguyên liệu)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Mục 4, 15; thẩm định và hồ sơ</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Mục 5-8, 9-11, 17</td>
+</tr>
+<tr>
+<td>5</td>
+<td>TT 28: Điều 3-4 (qua VBHN 20)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>TT 28: Điều 6-12, PL IX cũ và mới</td>
+</tr>
+<tr>
+<td>7</td>
+<td>TT 04: thân + TT 08, TT 36 (viết đè lên bản gốc)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>TT 04 PL I mục 10-20, rồi TRS 1052 mục 6</td>
+</tr>
+<tr>
+<td>9</td>
+<td>PL II / OECD mục II</td>
+</tr>
+<tr>
+<td>10</td>
+<td>TT 18 lướt; làm tình huống; lập mục lục tra nhanh</td>
+</tr>
+</tbody>
+</table></div>
+<p>Thi được dùng tài liệu (đề cương): in và dán tab cho TT 28 Điều 4, 7, 8, PL IX; TT 04 Điều 4, 11, PL I mục 18, PL IV. Mang theo cả bản cũ và ghi rõ bản nào đang hiệu lực <strong>vào ngày thi</strong>.</p>
+<h3 id="bh-7-câu-hỏi-tự-kiểm-tra">7. Câu hỏi tự kiểm tra</h3>
+<ol>
+<li>TT 18/2019 có áp dụng để đánh giá GMP nhà máy thuốc hóa dược không?</li>
+<li>Ngày 20/12/2026, tiêu chuẩn XII về thuốc thử lâm sàng đã bắt buộc chưa?</li>
+<li>Một cơ sở sản xuất thuốc viên hóa dược được chọn những bộ GMP nào?</li>
+<li>Phòng thử tương đương sinh học theo phụ lục nào của TT 04?</li>
+<li>Phân biệt DQ, IQ, OQ, PV.</li>
+<li>Vì sao QC phải độc lập với sản xuất?</li>
+<li>Khi nào được loại một kết quả OOS?</li>
+<li>Cơ sở mức 2 lần đầu và đánh giá duy trì: thời hạn khắc phục khác nhau thế nào?</li>
+<li>Mức tuân thủ của GMP và GLP khác nhau ở số mức và tiêu chí ra sao?</li>
+<li>WHO công bố bản GLP mới; cơ sở có bao lâu để áp dụng, tính từ đâu?</li>
+</ol>
+<h4 id="bh-đáp-án">Đáp án</h4>
+<ol>
+<li>Không. Đó là GMP thực phẩm bảo vệ sức khỏe; thuốc theo TT 28/2025.</li>
+<li>Chưa bắt buộc theo TT 45, vì TT 45 hiệu lực từ 01/01/2027.</li>
+<li>WHO (PL I), PIC/S (PL III), EU (PL IV), hoặc tương đương EU-GMP của SRA (Điều 4.1, 4.7).</li>
+<li>Phụ lục II, OECD (Điều 4.2).</li>
+<li>Thiết kế đúng; lắp đặt đúng; vận hành đúng; quy trình cho kết quả đạt nhất quán (TRS 986 4.3).</li>
+<li>Để quyết định chấp nhận, loại bỏ không bị áp lực sản lượng chi phối <strong>[Suy luận]</strong>; TRS 986 17.2 coi độc lập là nền tảng.</li>
+<li>Chỉ khi điều tra xác định rõ sai sót gây ra nó (mục 18.3).</li>
+<li>Lần đầu: nộp trong tối đa 6 tháng, hồ sơ mất giá trị sau 12 tháng nếu vẫn chưa đạt (Điều 8.2.d). Duy trì: 45 ngày (Điều 10.2.b).</li>
+<li>GMP: 4 mức, đếm số tồn tại nặng, nghiêm trọng (từ 2027 xét theo dây chuyền). GLP: 3 mức, chỉ xét có hay không tồn tại nặng, nghiêm trọng.</li>
+<li>12 tháng nếu phải đổi thiết bị, cơ sở vật chất; 6 tháng nếu khác; tính từ khi công bố trên cổng Bộ Y tế và Cục QLD (TT 04 Điều 4.3), không phải từ ngày WHO ban hành.</li>
+</ol>
+<h2 id=tai-lieu>Tài liệu gốc</h2><p>Bản đăng công khai không kèm file. Tải văn bản từ nguồn chính thức ghi trong <a href=#hieu-luc>danh mục tài liệu</a> ở đầu trang (mở mục "Danh mục tài liệu và cách kiểm").</p>
+<p class="stamp">Kiểm ngày 26/12/2026. Quy định có thể đã thay đổi: tự tra vbpl.vn hoặc cổng thông tin Bộ Y tế trước khi dùng cho công việc hay thi. Bài học do AI soạn và chỉ đọc chọn lọc văn bản.</p>
+</main></body></html>
