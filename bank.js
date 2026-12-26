@@ -16,6 +16,28 @@
     $("list").replaceChildren(...rows.map(b => {
       const d = document.createElement("article");
       d.className = "q " + (done[b.id] || "");
+      const tally = () => { $("count").textContent = `${rows.length} mục đang hiện · đã đúng ${BANK.filter(q => done[q.id] === "ok").length}/${BANK.length}`; };
+      if (b.o) {
+        d.innerHTML = `<small>${NAMES[b.mon]} · ${b.loai} ${b.so} · AI soạn, cần đối chiếu</small>
+          <a href="${b.mon}.html#bai-hoc">Mở bài học</a>${b.q}<div class="opts"></div><div class="why" hidden aria-live="polite"></div>`;
+        const box = d.querySelector(".opts"), why = d.querySelector(".why");
+        const btns = b.o.map((text, i) => {
+          const x = document.createElement("button"); x.type = "button"; x.innerHTML = text;
+          x.onclick = () => {
+            const right = i === b.d; done[b.id] = right ? "ok" : "no"; save(); d.className = "q " + done[b.id];
+            btns.forEach((y, j) => { y.disabled = true; y.className = j === b.d ? "right" : j === i ? "wrong" : ""; });
+            why.innerHTML = `<p><b>${right ? "Đúng." : "Chưa đúng."}</b></p>${b.a}<button type="button">Làm lại câu này</button>`;
+            why.hidden = false;
+            why.querySelector("button").onclick = () => {
+              delete done[b.id]; save(); d.className = "q "; why.hidden = true;
+              btns.forEach(y => { y.disabled = false; y.className = ""; }); tally();
+            };
+            tally();
+          };
+          box.append(x); return x;
+        });
+        return d;
+      }
       d.innerHTML = `<small>${NAMES[b.mon]} · ${b.loai} ${b.so} · ${b.nguon ? "Bổ sung (AI soạn thêm, cần đối chiếu)" : "Câu gốc (do AI soạn trước, đối chiếu lại)"}</small>
         <a href="${b.mon}.html#bai-hoc">Mở bài học</a>
         ${b.q}<details><summary>Xem đáp án</summary>${b.a}
